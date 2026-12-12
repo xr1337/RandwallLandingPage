@@ -33,4 +33,6 @@ $social-icons-background-color: {{ site.social_icons_background_color }};
 @import 
     "base",
     "layout",
-    "github-markdown"
+    "github-markdown";
+
+.dir-badges{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 0;padding:0}.dir-badges img{display:block;height:42px;width:auto}
