@@ -5,25 +5,21 @@ include_in_header: false
 ---
 
 **Last updated**
-Mar 31 2022
+Dec 28 2026
 
 # Privacy Policy
 
 ## 1.0 Information We Collect
 
-RandWall uses a privacy first analytics framework.
+The app sends the data below. We use it to find problems and see which features are used. It never includes your photos.
 
-Any data that is transmitted to the analytics server consists of the following:
+- **Usage events (Google Analytics for Firebase).** For example: the app was opened, a new wallpaper was picked, a settings item was tapped, a tip was bought. Google also receives a random ID for this installation, the time of the event, the app version, device type, system version, language and approximate location (such as country).
+- **Crash reports (Sentry).** When the app crashes or freezes, a technical report is sent with the app version, device type, system version and what the app was doing.
+- **Purchases (RevenueCat).** Your purchase status, linked to a customer ID, so that purchases can be unlocked and restored. If you use iCloud, this is the anonymous iCloud user ID that Apple gives the app. Apple handles the payment. We never see your card details.
 
-- An anonymized user identifier. The identifier is constant for each app install but cannot be traced back to any personally identifiable information.
-- An action taken, such as "App Launched" or "Settings Opened".
-- A time stamp when the action was taken.
-- Device metadata, namely platform, system version, app version, build number.
-- Additional metadata such as "Number of Items in the Database" or "Setting X is enabled".
+These companies process the data for us under their own terms: [Google](https://policies.google.com/privacy), [Sentry](https://sentry.io/privacy/) and [RevenueCat](https://www.revenuecat.com/privacy).
 
-IP addresses are never stored on the TelemetryDeck Server, neither in the database, nor in any log files, nor at any other place.
-
-RandWall does keep track of a userID and purchase. This is collected from our in-app purchase service which ensure PRO purchase functionality.
+App versions up to 2.7.133 sent usage events to [TelemetryDeck](https://telemetrydeck.com/privacy/) instead of Google Analytics.
 
 ### 1.2 Information you provide to us
 In a future version of the app it will be possible to share your own groups with other people, but you will always need to initiate this sharing yourself and you will be given a clear warning.
